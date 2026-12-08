@@ -303,6 +303,6 @@ python run.py
 # or
 python3 run.py
 ```
-
+[![Architecture diagram of narasimhamurthy4616/ransomwatch](https://gitdiagram.com/narasimhamurthy4616/ransomwatch/diagram.png)](https://gitdiagram.com/narasimhamurthy4616/ransomwatch?utm_source=readme&utm_medium=picture)
 This section keeps the setup steps concise and consistent with the earlier installation instructions.
 contributions are welcome 
